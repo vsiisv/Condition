@@ -38,8 +38,26 @@ def squares():
     print(f"Список квадратов нечетных чисел от 1 до 10: {squares_of_odd}")
 
 
+# Введи число
+def get_number():
+    count = 0
+    while True:
+        try:
+            number = int(input("Введите целое число: "))
+            if number >= 0:
+                count += 1
+            else:
+                print(f"Вы ввели {count} положительных целых числел.")
+                return
+        except ValueError:
+            print("Необходимо ввести целове число. Попробуйте еще раз")
+
+
 sum_of_even_1()
 sum_of_even_2()
 sum_of_even_3()
 sum_of_even()
+
 squares()
+
+get_number()
