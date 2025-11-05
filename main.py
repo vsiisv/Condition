@@ -1,3 +1,4 @@
+# Сумма всех четных чисел от 1 до 100
 def sum_of_even_1():
     sum = 0
     for number in range(0, 101, 2):
@@ -24,14 +25,21 @@ def sum_of_even_3():
 
 
 def sum_of_even():
-    numbers = range(100000)
+    numbers = range(100)
     count = len(numbers)
     half = count / 2
     sum = half * (half + 1)
     print(f"Сумма четных чисел от 1 до 100 равна {int(sum)}")
 
 
+# Список квадратов всех нечетных чисел
+def squares():
+    squares_of_odd = [num**2 for num in range(1, 10) if num % 2 != 0]
+    print(f"Список квадратов нечетных чисел от 1 до 10: {squares_of_odd}")
+
+
 sum_of_even_1()
 sum_of_even_2()
 sum_of_even_3()
 sum_of_even()
+squares()
